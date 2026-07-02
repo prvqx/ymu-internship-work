@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "school": "Riverbend High School",
+    "instrument": "Flute",
+    "instrumentClass": "Woodwind",
+    "condition": "Fair",
+    "serialNumber": "YMU-3286-B001",
+    "location": "Instrument Cage - Shelf 1",
+    "comment": "Sticky valve, playable but should be serviced."
+  },
+  {
+    "id": 2,
+    "school": "Riverbend High School",
+    "instrument": "Xylophone",
+    "instrumentClass": "Percussion",
+    "condition": "Good",
+    "serialNumber": "YMU-1488-C002",
+    "location": "Practice Room 3",
+    "comment": "Recently serviced, ready for use."
+  },
+  {
+    "id": 3,
+    "school": "Riverbend High School",
+    "instrument": "Trumpet",
+    "instrumentClass": "Brass",
+    "condition": "Good",
+    "serialNumber": "YMU-4257-D003",
+    "location": "Auditorium Storage",
+    "comment": "Recently serviced, ready for use."
+  },
+  {
+    "id": 4,
+    "school": "Union City High School",
+    "instrument": "Cello",
+    "instrumentClass": "Strings",
+    "condition": "Good",
+    "serialNumber": "YMU-1106-E004",
+    "location": "Auditorium Storage",
+    "comment": "Cleaned and checked at start of term."
+  },
+  {
+    "id": 5,
+    "school": "Maple Creek Elementary",
+    "instrument": "Cello",
+    "instrumentClass": "Strings",
+    "condition": "Good",
+    "serialNumber": "YMU-6514-F005",
+    "location": "Orchestra Closet",
+    "comment": "No issues reported."
+  },
+  {
+    "id": 6,
+    "school": "Riverbend High School",
+    "instrument": "Alto Saxophone",
+    "instrumentClass": "Woodwind",
+    "condition": "Good",
+    "serialNumber": "YMU-5333-G006",
+    "location": "Music Office",
+    "comment": "Cleaned and checked at start of term."
+  },
+  {
+    "id": 7,
+    "school": "Northgate Middle School",
+    "instrument": "Double Bass",
+    "instrumentClass": "Strings",
+    "condition": "Fair",
+    "serialNumber": "YMU-5803-H007",
+    "location": "Practice Room 3",
+    "comment": "Needs minor adjustment before next check-out."
+  },
+  {
+    "id": 8,
+    "school": "Willowbrook School of the Arts",
+    "instrument": "Violin",
+    "instrumentClass": "Strings",
+    "condition": "Fair",
+    "serialNumber": "YMU-1750-I008",
+    "location": "Front Office Hold",
+    "comment": "Needs minor adjustment before next check-out."
+  },
+  {
+    "id": 9,
+    "school": "Lakeside Academy",
+    "instrument": "Baritone",
+    "instrumentClass": "Brass",
+    "condition": "Missing",
+    "serialNumber": "YMU-7227-J009",
+    "location": "Instrument Cage - Shelf 1",
+    "comment": "Not returned at end of last checkout."
+  },
+  {
+    "id": 10,
+    "school": "Summit Charter School",
+    "instrument": "Double Bass",
+    "instrumentClass": "Strings",
+    "condition": "Fair",
+    "serialNumber": "YMU-7065-K010",
+    "location": "Music Office",
+    "comment": "Sticky valve, playable but should be serviced."
+  },
+  {
+    "id": 11,
+    "school": "Eastview High School",
+    "instrument": "Trumpet",
+    "instrumentClass": "Brass",
+    "condition": "Fair",
+    "serialNumber": "YMU-3803-L011",
+    "location": "Front Office Hold",
+    "comment": "Needs minor adjustment before next check-out."
+  },
+  {
+    "id": 12,
+    "school": "Union City High School",
+    "instrument": "Trombone",
+    "instrumentClass": "Brass",
+    "condition": "Good",
+    "serialNumber": "YMU-4598-M012",
+    "location": "Practice Room 3",
+    "comment": "Cleaned and checked at start of term."
+  },
+  {
+    "id": 13,
+    "school": "Eastview High School",
+    "instrument": "Clarinet",
+    "instrumentClass": "Woodwind",
+    "condition": "Good",
+    "serialNumber": "YMU-7572-N013",
+    "location": "Band Room Storage A",
+    "comment": "Cleaned and checked at start of term."
+  },
+  {
+    "id": 14,
+    "school": "Summit Charter School",
+    "instrument": "Alto Saxophone",
+    "instrumentClass": "Woodwind",
+    "condition": "Good",
+    "serialNumber": "YMU-4483-O014",
+    "location": "Auditorium Storage",
+    "comment": "Cleaned and checked at start of term."
+  },
+  {
+    "id": 15,
+    "school": "Fairhaven Elementary",
+    "instrument": "Viola",
+    "instrumentClass": "Strings",
+    "condition": "Broken",
+    "serialNumber": "YMU-3340-P015",
+    "location": "Truck 2 - Traveling Kit",
+    "comment": "Broken string, awaiting replacement."
+  },
+  {
+    "id": 16,
+    "school": "Summit Charter School",
+    "instrument": "Oboe",
+    "instrumentClass": "Woodwind",
+    "condition": "Good",
+    "serialNumber": "YMU-5304-Q016",
+    "location": "Loaner Bin",
+    "comment": "New pads/strings installed this year."
+  },
+  {
+    "id": 17,
+    "school": "Willowbrook School of the Arts",
+    "instrument": "Cello",
+    "instrumentClass": "Strings",
+    "condition": "Broken",
+    "serialNumber": "YMU-4593-R017",
+    "location": "Practice Room 3",
+    "comment": "Bent key, needs shop repair."
+  },
+  {
+    "id": 18,
+    "school": "Maple Creek Elementary",
+    "instrument": "Bass Drum",
+    "instrumentClass": "Percussion",
+    "condition": "Good",
+    "serialNumber": "YMU-3504-S018",
+    "location": "Band Room Storage A",
+    "comment": "Recently serviced, ready for use."
+  },
+  {
+    "id": 19,
+    "school": "Maple Creek Elementary",
+    "instrument": "Cello",
+    "instrumentClass": "Strings",
+    "condition": "Fair",
+    "serialNumber": "YMU-8668-T019",
+    "location": "Practice Room 3",
+    "comment": "Case latch is loose."
+  },
+  {
+    "id": 20,
+    "school": "Union City High School",
+    "instrument": "French Horn",
+    "instrumentClass": "Brass",
+    "condition": "Missing",
+    "serialNumber": "YMU-9797-U020",
+    "location": "Band Room Storage A",
+    "comment": "Not returned at end of last checkout."
+  },
+  {
+    "id": 21,
+    "school": "Summit Charter School",
+    "instrument": "Tuba",
+    "instrumentClass": "Brass",
+    "condition": "Good",
+    "serialNumber": "YMU-8433-V021",
+    "location": "Practice Room 3",
+    "comment": "No issues reported."
+  },
+  {
+    "id": 22,
+    "school": "Northgate Middle School",
+    "instrument": "French Horn",
+    "instrumentClass": "Brass",
+    "condition": "Missing",
+    "serialNumber": "YMU-2743-W022",
+    "location": "Orchestra Closet",
+    "comment": "Case found empty during audit."
+  },
+  {
+    "id": 23,
+    "school": "Summit Charter School",
+    "instrument": "Bass Drum",
+    "instrumentClass": "Percussion",
+    "condition": "Fair",
+    "serialNumber": "YMU-3646-X023",
+    "location": "Orchestra Closet",
+    "comment": "Small dent, does not affect sound."
+  },
+  {
+    "id": 24,
+    "school": "Union City High School",
+    "instrument": "Bass Drum",
+    "instrumentClass": "Percussion",
+    "condition": "Broken",
+    "serialNumber": "YMU-9005-Y024",
+    "location": "Auditorium Storage",
+    "comment": "Bent key, needs shop repair."
+  },
+  {
+    "id": 25,
+    "school": "Northgate Middle School",
+    "instrument": "Tenor Saxophone",
+    "instrumentClass": "Woodwind",
+    "condition": "Broken",
+    "serialNumber": "YMU-1949-Z025",
+    "location": "Instrument Cage - Shelf 2",
+    "comment": "Missing mouthpiece, cannot be played."
+  },
+  {
+    "id": 26,
+    "school": "Lakeside Academy",
+    "instrument": "Timpani",
+    "instrumentClass": "Percussion",
+    "condition": "Missing",
+    "serialNumber": "YMU-2133-A026",
+    "location": "Band Room Storage B",
+    "comment": "Believed to be with former student, follow up needed."
+  },
+  {
+    "id": 27,
+    "school": "Union City High School",
+    "instrument": "Oboe",
+    "instrumentClass": "Woodwind",
+    "condition": "Good",
+    "serialNumber": "YMU-3705-B027",
+    "location": "Repair Cart",
+    "comment": "New pads/strings installed this year."
+  },
+  {
+    "id": 28,
+    "school": "Summit Charter School",
+    "instrument": "Bass Drum",
+    "instrumentClass": "Percussion",
+    "condition": "Broken",
+    "serialNumber": "YMU-9835-C028",
+    "location": "Practice Room 3",
+    "comment": "Missing mouthpiece, cannot be played."
+  },
+  {
+    "id": 29,
+    "school": "Lakeside Academy",
+    "instrument": "Baritone",
+    "instrumentClass": "Brass",
+    "condition": "Good",
+    "serialNumber": "YMU-8177-D029",
+    "location": "Truck 2 - Traveling Kit",
+    "comment": "Cleaned and checked at start of term."
+  },
+  {
+    "id": 30,
+    "school": "Union City High School",
+    "instrument": "Double Bass",
+    "instrumentClass": "Strings",
+    "condition": "Good",
+    "serialNumber": "YMU-6539-E030",
+    "location": "Instrument Cage - Shelf 1",
+    "comment": "Recently serviced, ready for use."
+  },
+  {
+    "id": 31,
+    "school": "Northgate Middle School",
+    "instrument": "Timpani",
+    "instrumentClass": "Percussion",
+    "condition": "Fair",
+    "serialNumber": "YMU-1117-F031",
+    "location": "Auditorium Storage",
+    "comment": "Sticky valve, playable but should be serviced."
+  },
+  {
+    "id": 32,
+    "school": "Riverbend High School",
+    "instrument": "Clarinet",
+    "instrumentClass": "Woodwind",
+    "condition": "Good",
+    "serialNumber": "YMU-2160-G032",
+    "location": "Band Room Storage A",
+    "comment": "Cleaned and checked at start of term."
+  },
+  {
+    "id": 33,
+    "school": "Union City High School",
+    "instrument": "Trombone",
+    "instrumentClass": "Brass",
+    "condition": "Good",
+    "serialNumber": "YMU-9834-H033",
+    "location": "Repair Cart",
+    "comment": "No issues reported."
+  },
+  {
+    "id": 34,
+    "school": "Maple Creek Elementary",
+    "instrument": "Timpani",
+    "instrumentClass": "Percussion",
+    "condition": "Fair",
+    "serialNumber": "YMU-7669-I034",
+    "location": "Instrument Cage - Shelf 1",
+    "comment": "Case latch is loose."
+  },
+  {
+    "id": 35,
+    "school": "Lakeside Academy",
+    "instrument": "Tenor Saxophone",
+    "instrumentClass": "Woodwind",
+    "condition": "Good",
+    "serialNumber": "YMU-7939-J035",
+    "location": "Practice Room 3",
+    "comment": "Cleaned and checked at start of term."
+  },
+  {
+    "id": 36,
+    "school": "Cedarwood Middle School",
+    "instrument": "Double Bass",
+    "instrumentClass": "Strings",
+    "condition": "Broken",
+    "serialNumber": "YMU-1993-K036",
+    "location": "Band Room Storage A",
+    "comment": "Cracked body, out of service until repaired."
+  },
+  {
+    "id": 37,
+    "school": "Cedarwood Middle School",
+    "instrument": "Tuba",
+    "instrumentClass": "Brass",
+    "condition": "Broken",
+    "serialNumber": "YMU-4139-L037",
+    "location": "Band Room Storage B",
+    "comment": "Missing mouthpiece, cannot be played."
+  },
+  {
+    "id": 38,
+    "school": "Lakeside Academy",
+    "instrument": "Xylophone",
+    "instrumentClass": "Percussion",
+    "condition": "Good",
+    "serialNumber": "YMU-5563-M038",
+    "location": "Practice Room 3",
+    "comment": "No issues reported."
+  },
+  {
+    "id": 39,
+    "school": "Fairhaven Elementary",
+    "instrument": "Trombone",
+    "instrumentClass": "Brass",
+    "condition": "Broken",
+    "serialNumber": "YMU-2604-N039",
+    "location": "Band Room Storage B",
+    "comment": "Broken string, awaiting replacement."
+  },
+  {
+    "id": 40,
+    "school": "Northgate Middle School",
+    "instrument": "Xylophone",
+    "instrumentClass": "Percussion",
+    "condition": "Broken",
+    "serialNumber": "YMU-3724-O040",
+    "location": "Band Room Storage B",
+    "comment": "Missing mouthpiece, cannot be played."
+  },
+  {
+    "id": 41,
+    "school": "Cedarwood Middle School",
+    "instrument": "Snare Drum",
+    "instrumentClass": "Percussion",
+    "condition": "Good",
+    "serialNumber": "YMU-3697-P041",
+    "location": "Practice Room 3",
+    "comment": "Recently serviced, ready for use."
+  },
+  {
+    "id": 42,
+    "school": "Cedarwood Middle School",
+    "instrument": "Flute",
+    "instrumentClass": "Woodwind",
+    "condition": "Missing",
+    "serialNumber": "YMU-5673-Q042",
+    "location": "Instrument Cage - Shelf 2",
+    "comment": "Believed to be with former student, follow up needed."
+  },
+  {
+    "id": 43,
+    "school": "Cedarwood Middle School",
+    "instrument": "Xylophone",
+    "instrumentClass": "Percussion",
+    "condition": "Fair",
+    "serialNumber": "YMU-4111-R043",
+    "location": "Repair Cart",
+    "comment": "Sticky valve, playable but should be serviced."
+  },
+  {
+    "id": 44,
+    "school": "Summit Charter School",
+    "instrument": "Trumpet",
+    "instrumentClass": "Brass",
+    "condition": "Missing",
+    "serialNumber": "YMU-1998-S044",
+    "location": "Auditorium Storage",
+    "comment": "Case found empty during audit."
+  },
+  {
+    "id": 45,
+    "school": "Eastview High School",
+    "instrument": "Clarinet",
+    "instrumentClass": "Woodwind",
+    "condition": "Good",
+    "serialNumber": "YMU-9701-T045",
+    "location": "Repair Cart",
+    "comment": "New pads/strings installed this year."
+  },
+  {
+    "id": 46,
+    "school": "Maple Creek Elementary",
+    "instrument": "Clarinet",
+    "instrumentClass": "Woodwind",
+    "condition": "Missing",
+    "serialNumber": "YMU-2122-U046",
+    "location": "Band Room Storage B",
+    "comment": "Reported lost during transport."
+  },
+  {
+    "id": 47,
+    "school": "Willowbrook School of the Arts",
+    "instrument": "Alto Saxophone",
+    "instrumentClass": "Woodwind",
+    "condition": "Fair",
+    "serialNumber": "YMU-2964-V047",
+    "location": "Instrument Cage - Shelf 1",
+    "comment": "Case latch is loose."
+  },
+  {
+    "id": 48,
+    "school": "Willowbrook School of the Arts",
+    "instrument": "Trombone",
+    "instrumentClass": "Brass",
+    "condition": "Fair",
+    "serialNumber": "YMU-2343-W048",
+    "location": "Band Room Storage A",
+    "comment": "Slightly out of tune, needs setup."
+  },
+  {
+    "id": 49,
+    "school": "Cedarwood Middle School",
+    "instrument": "Timpani",
+    "instrumentClass": "Percussion",
+    "condition": "Fair",
+    "serialNumber": "YMU-4346-X049",
+    "location": "Music Office",
+    "comment": "Small dent, does not affect sound."
+  },
+  {
+    "id": 50,
+    "school": "Eastview High School",
+    "instrument": "Trombone",
+    "instrumentClass": "Brass",
+    "condition": "Good",
+    "serialNumber": "YMU-8491-Y050",
+    "location": "Orchestra Closet",
+    "comment": "Cleaned and checked at start of term."
+  },
+  {
+    "id": 51,
+    "school": "Eastview High School",
+    "instrument": "Alto Saxophone",
+    "instrumentClass": "Woodwind",
+    "condition": "Good",
+    "serialNumber": "YMU-2638-Z051",
+    "location": "Auditorium Storage",
+    "comment": "New pads/strings installed this year."
+  },
+  {
+    "id": 52,
+    "school": "Riverbend High School",
+    "instrument": "Xylophone",
+    "instrumentClass": "Percussion",
+    "condition": "Good",
+    "serialNumber": "YMU-6718-A052",
+    "location": "Instrument Cage - Shelf 2",
+    "comment": "No issues reported."
+  },
+  {
+    "id": 53,
+    "school": "Riverbend High School",
+    "instrument": "Trombone",
+    "instrumentClass": "Brass",
+    "condition": "Good",
+    "serialNumber": "YMU-9900-B053",
+    "location": "Orchestra Closet",
+    "comment": "Works perfectly, minor cosmetic wear only."
+  },
+  {
+    "id": 54,
+    "school": "Summit Charter School",
+    "instrument": "Guitar",
+    "instrumentClass": "Strings",
+    "condition": "Missing",
+    "serialNumber": "YMU-1128-C054",
+    "location": "Truck 2 - Traveling Kit",
+    "comment": "Case found empty during audit."
+  },
+  {
+    "id": 55,
+    "school": "Union City High School",
+    "instrument": "Baritone",
+    "instrumentClass": "Brass",
+    "condition": "Missing",
+    "serialNumber": "YMU-5333-D055",
+    "location": "Band Room Storage B",
+    "comment": "Reported lost during transport."
+  },
+  {
+    "id": 56,
+    "school": "Riverbend High School",
+    "instrument": "Tenor Saxophone",
+    "instrumentClass": "Woodwind",
+    "condition": "Fair",
+    "serialNumber": "YMU-5616-E056",
+    "location": "Orchestra Closet",
+    "comment": "Small dent, does not affect sound."
+  },
+  {
+    "id": 57,
+    "school": "Willowbrook School of the Arts",
+    "instrument": "Trumpet",
+    "instrumentClass": "Brass",
+    "condition": "Fair",
+    "serialNumber": "YMU-9280-F057",
+    "location": "Instrument Cage - Shelf 1",
+    "comment": "Small dent, does not affect sound."
+  },
+  {
+    "id": 58,
+    "school": "Fairhaven Elementary",
+    "instrument": "French Horn",
+    "instrumentClass": "Brass",
+    "condition": "Broken",
+    "serialNumber": "YMU-7939-G058",
+    "location": "Band Room Storage A",
+    "comment": "Cracked body, out of service until repaired."
+  },
+  {
+    "id": 59,
+    "school": "Summit Charter School",
+    "instrument": "Clarinet",
+    "instrumentClass": "Woodwind",
+    "condition": "Good",
+    "serialNumber": "YMU-3647-H059",
+    "location": "Orchestra Closet",
+    "comment": "Cleaned and checked at start of term."
+  },
+  {
+    "id": 60,
+    "school": "Fairhaven Elementary",
+    "instrument": "Xylophone",
+    "instrumentClass": "Percussion",
+    "condition": "Fair",
+    "serialNumber": "YMU-2832-I060",
+    "location": "Loaner Bin",
+    "comment": "Needs minor adjustment before next check-out."
+  },
+  {
+    "id": 61,
+    "school": "Riverbend High School",
+    "instrument": "Oboe",
+    "instrumentClass": "Woodwind",
+    "condition": "Fair",
+    "serialNumber": "YMU-3426-J061",
+    "location": "Music Office",
+    "comment": "Slightly out of tune, needs setup."
+  },
+  {
+    "id": 62,
+    "school": "Cedarwood Middle School",
+    "instrument": "Oboe",
+    "instrumentClass": "Woodwind",
+    "condition": "Good",
+    "serialNumber": "YMU-6862-K062",
+    "location": "Music Office",
+    "comment": "Recently serviced, ready for use."
+  },
+  {
+    "id": 63,
+    "school": "Lakeside Academy",
+    "instrument": "Trombone",
+    "instrumentClass": "Brass",
+    "condition": "Fair",
+    "serialNumber": "YMU-7658-L063",
+    "location": "Music Office",
+    "comment": "Slightly out of tune, needs setup."
+  },
+  {
+    "id": 64,
+    "school": "Willowbrook School of the Arts",
+    "instrument": "Oboe",
+    "instrumentClass": "Woodwind",
+    "condition": "Broken",
+    "serialNumber": "YMU-3900-M064",
+    "location": "Instrument Cage - Shelf 1",
+    "comment": "Missing mouthpiece, cannot be played."
+  },
+  {
+    "id": 65,
+    "school": "Cedarwood Middle School",
+    "instrument": "Flute",
+    "instrumentClass": "Woodwind",
+    "condition": "Good",
+    "serialNumber": "YMU-5065-N065",
+    "location": "Music Office",
+    "comment": "Works perfectly, minor cosmetic wear only."
+  },
+  {
+    "id": 66,
+    "school": "Summit Charter School",
+    "instrument": "Bassoon",
+    "instrumentClass": "Woodwind",
+    "condition": "Broken",
+    "serialNumber": "YMU-1634-O066",
+    "location": "Band Room Storage B",
+    "comment": "Broken string, awaiting replacement."
+  },
+  {
+    "id": 67,
+    "school": "Fairhaven Elementary",
+    "instrument": "Trombone",
+    "instrumentClass": "Brass",
+    "condition": "Good",
+    "serialNumber": "YMU-6000-P067",
+    "location": "Repair Cart",
+    "comment": "Cleaned and checked at start of term."
+  },
+  {
+    "id": 68,
+    "school": "Lakeside Academy",
+    "instrument": "Trombone",
+    "instrumentClass": "Brass",
+    "condition": "Good",
+    "serialNumber": "YMU-6378-Q068",
+    "location": "Instrument Cage - Shelf 1",
+    "comment": "Works perfectly, minor cosmetic wear only."
+  },
+  {
+    "id": 69,
+    "school": "Summit Charter School",
+    "instrument": "Alto Saxophone",
+    "instrumentClass": "Woodwind",
+    "condition": "Missing",
+    "serialNumber": "YMU-9346-R069",
+    "location": "Instrument Cage - Shelf 2",
+    "comment": "Unaccounted for since spring inventory."
+  },
+  {
+    "id": 70,
+    "school": "Cedarwood Middle School",
+    "instrument": "Xylophone",
+    "instrumentClass": "Percussion",
+    "condition": "Good",
+    "serialNumber": "YMU-5279-S070",
+    "location": "Band Room Storage A",
+    "comment": "Recently serviced, ready for use."
+  },
+  {
+    "id": 71,
+    "school": "Maple Creek Elementary",
+    "instrument": "Timpani",
+    "instrumentClass": "Percussion",
+    "condition": "Missing",
+    "serialNumber": "YMU-2776-T071",
+    "location": "Instrument Cage - Shelf 2",
+    "comment": "Not returned at end of last checkout."
+  },
+  {
+    "id": 72,
+    "school": "Willowbrook School of the Arts",
+    "instrument": "Cello",
+    "instrumentClass": "Strings",
+    "condition": "Good",
+    "serialNumber": "YMU-9379-U072",
+    "location": "Music Office",
+    "comment": "Works perfectly, minor cosmetic wear only."
+  },
+  {
+    "id": 73,
+    "school": "Riverbend High School",
+    "instrument": "Viola",
+    "instrumentClass": "Strings",
+    "condition": "Broken",
+    "serialNumber": "YMU-1727-V073",
+    "location": "Instrument Cage - Shelf 1",
+    "comment": "Bent key, needs shop repair."
+  },
+  {
+    "id": 74,
+    "school": "Cedarwood Middle School",
+    "instrument": "Flute",
+    "instrumentClass": "Woodwind",
+    "condition": "Fair",
+    "serialNumber": "YMU-6967-W074",
+    "location": "Loaner Bin",
+    "comment": "Sticky valve, playable but should be serviced."
+  },
+  {
+    "id": 75,
+    "school": "Cedarwood Middle School",
+    "instrument": "Alto Saxophone",
+    "instrumentClass": "Woodwind",
+    "condition": "Missing",
+    "serialNumber": "YMU-6143-X075",
+    "location": "Music Office",
+    "comment": "Case found empty during audit."
+  },
+  {
+    "id": 76,
+    "school": "Riverbend High School",
+    "instrument": "Baritone",
+    "instrumentClass": "Brass",
+    "condition": "Fair",
+    "serialNumber": "YMU-6344-Y076",
+    "location": "Truck 2 - Traveling Kit",
+    "comment": "Case latch is loose."
+  },
+  {
+    "id": 77,
+    "school": "Cedarwood Middle School",
+    "instrument": "Baritone",
+    "instrumentClass": "Brass",
+    "condition": "Fair",
+    "serialNumber": "YMU-7211-Z077",
+    "location": "Instrument Cage - Shelf 1",
+    "comment": "Case latch is loose."
+  },
+  {
+    "id": 78,
+    "school": "Maple Creek Elementary",
+    "instrument": "Guitar",
+    "instrumentClass": "Strings",
+    "condition": "Fair",
+    "serialNumber": "YMU-1006-A078",
+    "location": "Practice Room 3",
+    "comment": "Slightly out of tune, needs setup."
+  },
+  {
+    "id": 79,
+    "school": "Summit Charter School",
+    "instrument": "Baritone",
+    "instrumentClass": "Brass",
+    "condition": "Good",
+    "serialNumber": "YMU-6279-B079",
+    "location": "Auditorium Storage",
+    "comment": "New pads/strings installed this year."
+  },
+  {
+    "id": 80,
+    "school": "Fairhaven Elementary",
+    "instrument": "Double Bass",
+    "instrumentClass": "Strings",
+    "condition": "Good",
+    "serialNumber": "YMU-8752-C080",
+    "location": "Instrument Cage - Shelf 1",
+    "comment": "New pads/strings installed this year."
+  },
+  {
+    "id": 81,
+    "school": "Maple Creek Elementary",
+    "instrument": "Alto Saxophone",
+    "instrumentClass": "Woodwind",
+    "condition": "Good",
+    "serialNumber": "YMU-6491-D081",
+    "location": "Truck 2 - Traveling Kit",
+    "comment": "New pads/strings installed this year."
+  },
+  {
+    "id": 82,
+    "school": "Riverbend High School",
+    "instrument": "Trombone",
+    "instrumentClass": "Brass",
+    "condition": "Fair",
+    "serialNumber": "YMU-3414-E082",
+    "location": "Instrument Cage - Shelf 1",
+    "comment": "Sticky valve, playable but should be serviced."
+  },
+  {
+    "id": 83,
+    "school": "Northgate Middle School",
+    "instrument": "Clarinet",
+    "instrumentClass": "Woodwind",
+    "condition": "Good",
+    "serialNumber": "YMU-2193-F083",
+    "location": "Repair Cart",
+    "comment": "New pads/strings installed this year."
+  },
+  {
+    "id": 84,
+    "school": "Fairhaven Elementary",
+    "instrument": "Cello",
+    "instrumentClass": "Strings",
+    "condition": "Broken",
+    "serialNumber": "YMU-7291-G084",
+    "location": "Auditorium Storage",
+    "comment": "Missing mouthpiece, cannot be played."
+  },
+  {
+    "id": 85,
+    "school": "Fairhaven Elementary",
+    "instrument": "Viola",
+    "instrumentClass": "Strings",
+    "condition": "Good",
+    "serialNumber": "YMU-2746-H085",
+    "location": "Truck 2 - Traveling Kit",
+    "comment": "Recently serviced, ready for use."
+  },
+  {
+    "id": 86,
+    "school": "Cedarwood Middle School",
+    "instrument": "Trombone",
+    "instrumentClass": "Brass",
+    "condition": "Good",
+    "serialNumber": "YMU-8611-I086",
+    "location": "Front Office Hold",
+    "comment": "New pads/strings installed this year."
+  },
+  {
+    "id": 87,
+    "school": "Northgate Middle School",
+    "instrument": "Xylophone",
+    "instrumentClass": "Percussion",
+    "condition": "Good",
+    "serialNumber": "YMU-3184-J087",
+    "location": "Band Room Storage B",
+    "comment": "Works perfectly, minor cosmetic wear only."
+  },
+  {
+    "id": 88,
+    "school": "Fairhaven Elementary",
+    "instrument": "Bass Drum",
+    "instrumentClass": "Percussion",
+    "condition": "Missing",
+    "serialNumber": "YMU-8251-K088",
+    "location": "Auditorium Storage",
+    "comment": "Unaccounted for since spring inventory."
+  },
+  {
+    "id": 89,
+    "school": "Willowbrook School of the Arts",
+    "instrument": "Bass Drum",
+    "instrumentClass": "Percussion",
+    "condition": "Good",
+    "serialNumber": "YMU-3607-L089",
+    "location": "Loaner Bin",
+    "comment": "Works perfectly, minor cosmetic wear only."
+  },
+  {
+    "id": 90,
+    "school": "Fairhaven Elementary",
+    "instrument": "Double Bass",
+    "instrumentClass": "Strings",
+    "condition": "Good",
+    "serialNumber": "YMU-9540-M090",
+    "location": "Instrument Cage - Shelf 1",
+    "comment": "Cleaned and checked at start of term."
+  }
+]

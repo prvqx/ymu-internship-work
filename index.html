@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>YMU Instrument Check-In</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-row">
+      <div>
+        <p class="brand-eyebrow">YMU &middot; Instrument Inventory</p>
+        <h1 class="app-title">Instrument <em>Check&#8209;In</em></h1>
+        <p class="app-subtitle">A practice ledger for tracking fake YMU instruments across schools — condition, serial number, and where each one lives right now.</p>
+      </div>
+      <div class="header-stats" id="statPills"></div>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="search-wrap field-group">
+      <label for="searchInput">Search</label>
+      <div style="position:relative;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="searchInput" class="search-input" placeholder="School, instrument, serial…" />
+      </div>
+    </div>
+
+    <div class="field-group">
+      <label for="filterCondition">Filter by condition</label>
+      <select id="filterCondition" class="select-control">
+        <option value="all">All conditions</option>
+        <option value="Good">Good</option>
+        <option value="Fair">Fair</option>
+        <option value="Broken">Broken</option>
+        <option value="Missing">Missing</option>
+      </select>
+    </div>
+
+    <div class="field-group">
+      <label for="sortSelect">Sort by</label>
+      <select id="sortSelect" class="select-control">
+        <option value="condition-worst-best">Condition: worst → best</option>
+        <option value="condition-best-worst">Condition: best → worst</option>
+        <option value="class-alpha">Instrument class: A → Z</option>
+        <option value="school-alpha">School: A → Z</option>
+      </select>
+    </div>
+
+    <div class="toolbar-spacer"></div>
+
+    <button class="btn btn-primary" id="openModalBtn" type="button">
+      <span class="btn-plus-icon">+</span> Add Record
+    </button>
+  </div>
+
+  <main>
+    <div class="table-card">
+      <div class="table-scroll" id="tableScroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Instrument</th>
+              <th>School</th>
+              <th>Condition</th>
+              <th>Serial Number</th>
+              <th>Location</th>
+              <th>Comment</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody">
+            <!-- rows injected by script.js -->
+          </tbody>
+        </table>
+      </div>
+      <div class="result-count" id="resultCount"></div>
+    </div>
+
+    <section class="json-panel" id="jsonPanel">
+      <div class="json-panel-header" id="jsonPanelToggle">
+        <h2><span class="chevron">&#9656;</span> View underlying JSON data</h2>
+        <span class="hint" id="jsonPanelHint">data/instruments.json</span>
+      </div>
+      <div class="json-panel-body">
+        <pre id="jsonOutput"></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    YMU Instrument Check-In Mini App &mdash; Day 3 practice project. All data is fake / placeholder.
+  </footer>
+
+  <!-- Add Record Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <h2>Add Instrument</h2>
+          <p>This creates a new fake record and adds it to the on-screen list.</p>
+        </div>
+        <button class="modal-close" id="closeModalBtn" type="button" aria-label="Close">&times;</button>
+      </div>
+      <form id="addForm">
+        <div class="form-row">
+          <label for="fSchool">School</label>
+          <input type="text" id="fSchool" placeholder="e.g. Northgate Middle School" required />
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-row">
+            <label for="fInstrument">Instrument</label>
+            <input type="text" id="fInstrument" placeholder="e.g. Trumpet" required />
+          </div>
+          <div class="form-row">
+            <label for="fClass">Instrument Class</label>
+            <select id="fClass" required>
+              <option value="">Select…</option>
+              <option>Woodwind</option>
+              <option>Brass</option>
+              <option>Strings</option>
+              <option>Percussion</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-row">
+            <label for="fCondition">Condition</label>
+            <select id="fCondition" required>
+              <option value="Good">Good</option>
+              <option value="Fair">Fair</option>
+              <option value="Broken">Broken</option>
+              <option value="Missing">Missing</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="fSerial">Serial Number</label>
+            <input type="text" id="fSerial" placeholder="e.g. YMU-4821-A001" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="fLocation">Location</label>
+          <input type="text" id="fLocation" placeholder="e.g. Band Room Storage A" required />
+        </div>
+
+        <div class="form-row">
+          <label for="fComment">Comment</label>
+          <textarea id="fComment" placeholder="Optional note about condition or history…"></textarea>
+        </div>
+
+        <p class="hint">Saving turns this form into a JSON object and adds it to the list in memory — nothing is uploaded anywhere. See notes.md for how this would work with a real server.</p>
+
+        <div class="form-actions">
+          <button type="button" class="btn btn-ghost" id="cancelBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Instrument</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"><span class="dot"></span><span id="toastText"></span></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
